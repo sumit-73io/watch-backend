@@ -1,0 +1,17 @@
+{
+  "name": "project01",
+  "version": "1.0.0",
+  "description": "a project( youtube clone like) to understand backend",
+  "keywords": [
+    "javaScript",
+    "backend",
+    "chamber"
+  ],
+  "license": "ISC",
+  "author": "Sumit Sharma",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
